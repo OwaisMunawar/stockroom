@@ -12,7 +12,7 @@ A cycle count says how many units the inspector observed, not how many units to 
 
 **Rejected:** allowing model tool calls to mutate inventory, or trusting a generated product name or numeric explanation. A source check establishes correspondence to a note; it cannot establish that the shelf observation is true. Fractions, estimates and number words are deliberately unsupported.
 
-The native module uses Swift 6 complete concurrency checking and warnings as errors. SDK 57's prebuilt umbrella headers contain forward-declared React protocols. Clang diagnostics from imported vendor headers are isolated at the module boundary; this does not disable Swift diagnostics in the module's own source.
+The native module uses Swift 6 complete concurrency checking and warnings as errors. Expo's prebuilt umbrella headers contain forward-declared React protocols. Clang diagnostics from imported vendor headers are isolated at the module boundary; this does not disable Swift diagnostics in the module's own source.
 
 ## ADR 3 — Save the count before attempting delivery
 
