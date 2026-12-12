@@ -59,7 +59,7 @@ flowchart TD
 
 | Concern             | Choice                                                                                     |
 | ------------------- | ------------------------------------------------------------------------------------------ |
-| Mobile              | React Native 0.86.3, Expo SDK 57.0.31, React 19.2.3                                        |
+| Mobile              | React Native 0.88.3, Expo SDK 58.0.31, React 19.2.3                                        |
 | Types and contracts | TypeScript strict + `noUncheckedIndexedAccess`, Zod 4.6.7                                  |
 | Persistence         | expo-sqlite on mobile; Node's built-in SQLite in the reference server and tests            |
 | Native drafts       | Apple Foundation Models, guided Swift generation, Swift 6 complete concurrency checking    |
