@@ -3,7 +3,7 @@
 Offline cycle counts with reviewed drafts, durable delivery and explicit conflict resolution.
 
 [![CI](https://github.com/OwaisMunawar/stockroom/actions/workflows/ci.yml/badge.svg)](https://github.com/OwaisMunawar/stockroom/actions/workflows/ci.yml)
-![Expo 57](https://img.shields.io/badge/Expo-57-17283F?logo=expo)
+![Expo 57](https://img.shields.io/badge/Expo-58-17283F?logo=expo)
 ![TypeScript strict](https://img.shields.io/badge/TypeScript-strict-395CDD)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
@@ -59,14 +59,14 @@ flowchart TD
 
 | Concern             | Choice                                                                                     |
 | ------------------- | ------------------------------------------------------------------------------------------ |
-| Mobile              | React Native 0.86.3, Expo SDK 57.0.31, React 19.2.3                                        |
+| Mobile              | React Native 0.88.3, Expo SDK 58.0.31, React 19.2.3                                        |
 | Types and contracts | TypeScript strict + `noUncheckedIndexedAccess`, Zod 4.6.7                                  |
 | Persistence         | expo-sqlite on mobile; Node's built-in SQLite in the reference server and tests            |
 | Native drafts       | Apple Foundation Models, guided Swift generation, Swift 6 complete concurrency checking    |
 | UI                  | Shared React Native primitives, safe areas, semantic controls and keyboard-aware scrolling |
 | Quality             | Jest, React Native Testing Library 14, real SQLite/HTTP tests, XCTest simulator workflows  |
 
-SDK 57 is a deliberate compatibility choice for the verified Xcode 26.6 toolchain. SDK upgrades are reviewed with their native toolchain changes. Android uses rules/manual entry; the Foundation Models adapter is iOS-only.
+The app is on Expo SDK 58; the simulator run recorded in [docs/VERIFICATION.md](docs/VERIFICATION.md) was made on SDK 57 with Xcode 26.6. SDK upgrades are reviewed with their native toolchain changes. Android uses rules/manual entry; the Foundation Models adapter is iOS-only.
 
 ## Quick start
 

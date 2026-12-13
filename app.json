@@ -17,7 +17,7 @@
     "android": {
       "package": "com.owaismunawar.stockroom"
     },
-    "plugins": ["expo-sqlite"],
+    "plugins": ["expo-sqlite", "expo-status-bar"],
     "icon": "./assets/icon.png"
   }
 }
